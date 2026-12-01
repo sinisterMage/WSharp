@@ -62,3 +62,4 @@
 2026-11-28	compiler	ok	f68c2d25b7794fc01a49e7b8c477c0c679de4952	x86_64-unknown-linux-gnu	nightly=success parity=success conformance=success event=schedule run=46137615088
 2026-11-29	compiler	ok	f68c2d25b7794fc01a49e7b8c477c0c679de4952	x86_64-unknown-linux-gnu	nightly=success parity=success conformance=success event=schedule run=46255534830
 2026-11-30	compiler	ok	f68c2d25b7794fc01a49e7b8c477c0c679de4952	x86_64-unknown-linux-gnu	nightly=success parity=success conformance=success event=schedule run=46418905829
+2026-12-01	compiler	ok	f68c2d25b7794fc01a49e7b8c477c0c679de4952	x86_64-unknown-linux-gnu	nightly=success parity=success conformance=success event=schedule run=46732653632
