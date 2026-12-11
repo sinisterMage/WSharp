@@ -71,3 +71,4 @@
 2026-12-08	compiler	fail	f68c2d25b7794fc01a49e7b8c477c0c679de4952	x86_64-unknown-linux-gnu	nightly=success parity=abandoned conformance=abandoned event=schedule run=48073293788
 2026-12-09	compiler	fail	f68c2d25b7794fc01a49e7b8c477c0c679de4952	x86_64-unknown-linux-gnu	nightly=success parity=abandoned conformance=abandoned event=schedule run=48338540099
 2026-12-10	compiler	fail	f68c2d25b7794fc01a49e7b8c477c0c679de4952	x86_64-unknown-linux-gnu	nightly=success parity=abandoned conformance=success event=schedule run=48603043579
+2026-12-11	compiler	fail	f68c2d25b7794fc01a49e7b8c477c0c679de4952	x86_64-unknown-linux-gnu	nightly=success parity=abandoned conformance=success event=schedule run=48850640652
